@@ -12,8 +12,8 @@ $site = [
     // Floating tags around the hero photo.
     'stack'    => ['PHP', 'CodeIgniter 4', 'MySQL'],
     'tagline'  => 'Crafting exceptional digital experiences through user-centered design',
-    'intro'    => "I am a passionate App and Web Developer with [X]
-     years of experience building scalable, high-performing digital products.
+    'intro'    => "I am a passionate App and Web Developer, Data Analyst
+      aiming to buil scalable, high-performing digital products.
       My core stack includes [JavaScript / TypeScript, React, Node.js, Python, php], 
       and I specialize in bridging the gap between sleek UI/UX design and rock-solid backend architecture. Whether launching cross-platform mobile apps or optimizing web conversion rates, I focus on writing clean, maintainable code that solves real user problems. When I’m not pushing code, you can find me [mention a hobby, e.g., exploring open-source projects or hiking].",
     'hero_img' => 'assets/img/hero.png',
